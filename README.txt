@@ -1,4 +1,4 @@
-AZUL | Mesa de pontuação
+Blue Score | Mesa de pontuação
 Desenvolvido por Luiz Henrique Pazine Cardeliquio e Maria Eduarda Gaglianone.
 
 Envie todos os arquivos desta pasta para a raiz de um repositório público no GitHub. Settings > Pages > Deploy from a branch > main > / (root) > Save.
