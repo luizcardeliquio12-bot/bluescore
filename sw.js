@@ -1,4 +1,4 @@
-const CACHE='azul-mesa-v5-bluescore-sem-logo';
+const CACHE='azul-mesa-v6-bluescore-bonus';
 const PREFIX='azul-mesa-';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png','./logo.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
